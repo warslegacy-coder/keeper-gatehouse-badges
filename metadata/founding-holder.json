@@ -1,0 +1,38 @@
+{
+  "name": "Founding Holder",
+  "description": "Founding Holder badge from the $KEEPER Gatehouse. Claimed during the Week 5 contest (Dec 14\u201320, 2026) by a verified Telegram player with at least one game score whose wallet held 1,000,000+ $KEEPER at claim time. Only 50 exist. Limited-time: minting closed for good on Dec 20, 2026 at 12 PM CST. Tradable. A collectible, not an investment.",
+  "image": "https://keepercat.xyz/nft/founding-holder.png",
+  "external_url": "https://keepercat.xyz/games/",
+  "attributes": [
+    {
+      "trait_type": "Badge",
+      "value": "Founding Holder"
+    },
+    {
+      "trait_type": "Tier",
+      "value": 2,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Season",
+      "value": "Week 5"
+    },
+    {
+      "trait_type": "Requirement",
+      "value": "1 Telegram account + 1 game score + 1M $KEEPER"
+    },
+    {
+      "trait_type": "Max Supply",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Claim Window",
+      "value": "Dec 14 \u2013 Dec 20, 2026"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "KEEPER Gatehouse Badges"
+    }
+  ]
+}

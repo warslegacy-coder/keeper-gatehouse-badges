@@ -1,0 +1,42 @@
+{
+  "name": "Tower Maze Defense Badge",
+  "description": "Tower Maze Defense badge from the $KEEPER Gatehouse. Claimed during the Week 5 contest (Dec 14-20, 2026) by a verified Telegram player with at least one score in Tower Maze Defense. Only 50 exist. Limited-time: minting closed for good on Dec 20, 2026 at 12 PM CST. Tradable. A collectible, not an investment.",
+  "image": "https://keepercat.xyz/nft/tmd.png",
+  "external_url": "https://keepercat.xyz/games/",
+  "attributes": [
+    {
+      "trait_type": "Badge",
+      "value": "Tower Maze Defense"
+    },
+    {
+      "trait_type": "Game",
+      "value": "Tower Maze Defense"
+    },
+    {
+      "trait_type": "Tier",
+      "value": 4,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Season",
+      "value": "Week 5"
+    },
+    {
+      "trait_type": "Requirement",
+      "value": "1 Telegram account + 1 score in Tower Maze Defense"
+    },
+    {
+      "trait_type": "Max Supply",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Claim Window",
+      "value": "Dec 14 - Dec 20, 2026"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "KEEPER Gatehouse Badges"
+    }
+  ]
+}
